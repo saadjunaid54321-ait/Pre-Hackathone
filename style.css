@@ -1,0 +1,46 @@
+#button {
+    width: 140;
+    height: 40;
+    top: 32px;
+    left: 1183px;
+    gap: 10px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 50px;
+    padding-top: 5px;
+    padding-right: 26px;
+    padding-bottom: 5px;
+    padding-left: 26px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 1);
+}
+
+.fix-top {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1030;
+}
+
+.text-medium {
+    text-align: center;
+    color: white;
+    width: 587;
+    height: 122;
+    top: 237px;
+    left: 181px;
+    angle: 0 deg;
+    opacity: 1;
+
+}
+.text-center{
+    text-align: center;
+    background-attachment: fixed;
+}
+.color-changed{
+    color: #491D8B;
+text-emphasis: none;
+
+}
